@@ -32,6 +32,7 @@ Features
  - Pytest suite and small examples
 
 https://github.com/mattbriggs/Pattern-Miner
+
 ---
 **Final State Press Blog**
 
